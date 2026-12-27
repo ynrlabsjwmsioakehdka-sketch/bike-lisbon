@@ -1,0 +1,61 @@
+{
+  "name": "bike-lisbon-spawnite",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepareGame": "npm --prefix .. run build && node prepare.mjs",
+    "build": "npm run prepareGame && spawnite build",
+    "release": "npm run prepareGame && spawnite publish"
+  },
+  "dependencies": {
+    "@spawnite/engine": "0.2.5",
+    "@spawnite/schema": "0.2.5",
+    "@spawnite/ui": "0.2.5",
+    "three": "npm:@spawnite/three@0.187.0-spawnite.16"
+  },
+  "devDependencies": {
+    "@spawnite/cli": "0.2.5",
+    "vite": "8.4.5"
+  },
+  "overrides": {
+    "three": "npm:@spawnite/three@0.187.0-spawnite.16"
+  },
+  "spawnite": {
+    "devices": [
+      "desktop",
+      "phone",
+      "tablet"
+    ],
+    "game": "87055030",
+    "store": {
+      "name": "Bike Lisbon",
+      "genre": "racing",
+      "tags": [
+        "open-world",
+        "cozy",
+        "adventure"
+      ],
+      "age": "13+",
+      "tagline": "Race tram 28 through Lisbon or take a quiet ride along the river in Belém.",
+      "description": "Start at one of 44 bike docks and follow real streets up the hills of Lisbon. Try to beat the yellow tram through the old town, or follow the waterfront past Belém Tower. Find 66 sights and uncover 22 street stories along the way.\n\nUse touch controls on a phone or tablet. On a keyboard, ride with WASD, press M for the map and P to take a photo. Change the weather or the time of day to catch your favourite view.\n\nOriginal game by drcollect. Adapted for Spawnite from github.com/drcollect/bike-lisbon. Map data © OpenStreetMap contributors and Overture Maps Foundation (ODbL 1.0).",
+      "capture": {
+        "file": "store/centre.jpg",
+        "alt": "A cyclist looks over the handlebars along a sunny Lisbon street lined with cafés and parked scooters."
+      },
+      "previews": [
+        {
+          "file": "store/tram.jpg",
+          "alt": "A yellow tram winds between buildings on a narrow street."
+        },
+        {
+          "file": "store/comercio.jpg",
+          "alt": "The arch of Praça do Comércio and the equestrian statue against a blue sky."
+        },
+        {
+          "file": "store/torre.jpg",
+          "alt": "Belém Tower stands in the river beside the waterfront."
+        }
+      ]
+    }
+  }
+}
